@@ -23,7 +23,3 @@ I'm a vocational high school student from Türkiye with a slightly unhealthy obs
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nec0ti&layout=compact&theme=dark" alt="Most used languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nec0ti&theme=dark" alt="GitHub Streak" />
-
-<img src="https://profile-counter.glitch.me/Nec0ti/count.svg?" alt="visitors count" />
-
