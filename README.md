@@ -1,15 +1,29 @@
-<h1 align="center">Nec0ti</h1>
+# sup?, I'm Necoti
+### Electronics · Embedded systems
 
-<p align="center">Electronics · Embedded systems · FPGA</p>
+I'm a vocational high school student from Türkiye with a slightly unhealthy obsession with electronics. I spend most of my free time designing PCBs, building robots, fixing things I probably broke myself, and messing around with FPGAs. Currently building an RV32I CPU because apparently using one wasn't enough.
 
-I’m a vocational high-school student in Türkiye focused on electrical and electronic systems. I learn by making things: repairing electronics, building robots and PCBs, and experimenting with FPGA logic. Lately, I’ve been studying computer architecture by building an RV32I CPU.
+## Skills
 
-I also volunteer with TED Translators, translating educational videos from English into Turkish.
-
-### Code by language
-
-<p align="center">
-  <img src="language-mix.svg" alt="Programming-language mix across 19 public repositories, measured by code size" width="440" />
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claudecode/claudecode-original.svg" alt="claude code" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codex/codex-original.svg" alt="codex" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" alt="debian" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" alt="raspberrypi" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/>&nbsp;
 </p>
 
-<p align="center"><a href="https://necoti.dev/cv">Full CV ↗</a></p>
+## GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=Nec0ti&show_icons=true&count_private=true&theme=dark" alt="GitHub Statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nec0ti&layout=compact&theme=dark" alt="Most used languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nec0ti&theme=dark" alt="GitHub Streak" />
+
+<img src="https://profile-counter.glitch.me/Nec0ti/count.svg?" alt="visitors count" />
+
