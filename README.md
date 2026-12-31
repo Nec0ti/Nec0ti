@@ -1,7 +1,7 @@
 # sup?, I'm Necoti
 ### Electronics · Embedded systems · Software
 
-I'm a vocational high school student from Türkiye with a slightly unhealthy obsession with electronics. I spend most of my free time designing PCBs, building robots, fixing things I probably broke myself, and messing around with FPGAs. Currently building an RV32I CPU because apparently using one wasn't enough.
+I'm a student from Türkiye with a slightly unhealthy obsession with electronics. I spend most of my free time designing PCBs, building robots, fixing things I probably broke myself, and messing around with FPGAs. Currently building an RV32I CPU because apparently using one wasn't enough.
 
 ## Skills
 
